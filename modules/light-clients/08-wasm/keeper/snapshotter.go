@@ -138,7 +138,7 @@ func (ws *WasmSnapshotter) processAllItems(
 		}
 
 		if err := cb(ctx, ws.keeper, payload); err != nil {
-			return errorsmod.Wrap(err, "failure processing snapshot item")
+			return errorsmod.Wrap(err, "failure processing snapshot item.")
 		}
 	}
 
